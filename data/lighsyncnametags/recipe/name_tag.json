@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:paper",
+    "M": "#lighsyncnametags:nuggets"
+  },
+  "pattern": [
+    " M",
+    "# "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:name_tag"
+  },
+  "show_notification": true
+}
